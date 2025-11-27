@@ -1,0 +1,51 @@
+
+#nosotros{
+  scroll-margin-top: 100px;
+}
+.accordion{
+    width: 80%;
+    display:flexbox;
+    align-items: flex-end;
+    margin: 20px 10vw;
+
+}
+.acordion-content{
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height .4s ease;
+}
+
+.acordion_active {
+  max-height: 500px; /* Ajusta según el contenido */
+}
+
+/* Opcional: estilos visuales */
+.item {
+  margin-bottom: 10px;
+}
+
+.btn-nosotros {
+  width: 100%;
+  height: 60px;
+  text-align: center;
+  padding: 10px;
+  cursor: pointer;
+  border: none;
+  background: #eee;
+  font-size: 20px;
+  border-radius: 20px 20px 0 0;
+}
+
+.btn-nosotros.active-btn{
+  background:#e37422;
+  color: white;
+
+}
+
+.descripcion {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 0 0 20px 20px ;
+  height: auto;
+}

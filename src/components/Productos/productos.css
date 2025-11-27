@@ -1,0 +1,40 @@
+#productos{
+    scroll-margin-top: 100px;
+}
+.estante{
+    display: flex;
+    margin: 20px 3vw;
+}
+.producto{
+    margin: 20px 10px 0 10px;
+    width: 30vw;
+}
+.titulo {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 20px 20px 0 0 ;
+  height: 60px;
+  margin: 0;
+  font-size: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.imagen{
+    width: 30vw;
+}
+
+@media only screen and (max-width: 760px){
+    .estante{
+    flex-direction:column;
+    margin: 20px 10vw;
+    }
+    
+    .producto{
+        width: 78vw;
+    }
+    .imagen{
+        width: 78vw;
+    }
+}
